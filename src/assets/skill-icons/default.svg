@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="256" cy="256" r="240" fill="url(#paint0_radial)" />
+  <circle cx="256" cy="256" r="180" fill="url(#paint1_radial)" />
+  <path d="M256 80C158.1 80 80 158.1 80 256C80 353.9 158.1 432 256 432C353.9 432 432 353.9 432 256C432 158.1 353.9 80 256 80ZM256 400C175.3 400 112 336.7 112 256C112 175.3 175.3 112 256 112C336.7 112 400 175.3 400 256C400 336.7 336.7 400 256 400Z" fill="white" fill-opacity="0.5"/>
+  <path d="M320 236C327.2 236 333.5 241.6 335.5 249.2L351.5 308.2C354.5 319.2 346.5 330 335.2 330H176.8C165.5 330 157.5 319.2 160.5 308.2L176.5 249.2C178.5 241.6 184.8 236 192 236H320ZM252 190C252 178.95 260.95 170 272 170C283.05 170 292 178.95 292 190C292 201.05 283.05 210 272 210C260.95 210 252 201.05 252 190ZM186 212C186 202.06 194.06 194 204 194C213.94 194 222 202.06 222 212C222 221.94 213.94 230 204 230C194.06 230 186 221.94 186 212Z" fill="white" fill-opacity="0.8"/>
+  <defs>
+    <radialGradient id="paint0_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(240)">
+      <stop stop-color="#6366F1" />
+      <stop offset="1" stop-color="#4338CA" />
+    </radialGradient>
+    <radialGradient id="paint1_radial" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 256) rotate(90) scale(180)">
+      <stop stop-color="#6366F1" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#4338CA" stop-opacity="0.2" />
+    </radialGradient>
+  </defs>
+</svg>
